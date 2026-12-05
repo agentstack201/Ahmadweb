@@ -1,0 +1,7 @@
+/*
+  خط ثمانية (Thmanyah)
+  الترخيص: https://font.thmanyah.com/licenses
+  الملفات تُحمَّل من الموقع الرسمي فقط (font.thmanyah.com) وتوضع في src/fonts/thmanyah/
+  ثم يُشغَّل: npm run fonts   (يولّد @font-face هنا ويدمجها في البناء بأسماء مشفّرة)
+  إلى أن تتوفر الملفات، يُستخدم IBM Plex Sans Arabic تلقائيًا.
+*/

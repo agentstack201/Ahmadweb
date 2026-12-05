@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>أحمد | مصمم ومطوّر واجهات</title>
+  <meta name="description" content="الموقع الشخصي لأحمد: أعمال ومهارات وطرق التواصل." />
+  <meta name="theme-color" content="#1E1510" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+  <header class="nav" id="top">
+    <a class="nav__name" href="#top">أحمد</a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+      <span class="sr">القائمة</span><i></i><i></i>
+    </button>
+    <nav id="nav-links" class="nav__links" aria-label="الأقسام">
+      <a href="#about">عنّي</a>
+      <a href="#skills">مهاراتي</a>
+      <a href="#work">أعمالي</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <main id="main">
+    <!-- البداية -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="hero__title">
+        <span class="mask"><span class="word">أحمد</span></span>
+        <span class="mask"><span class="word hero__family">[اسم العائلة]</span></span>
+      </h1>
+      <p class="hero__lead reveal-hero">
+        أصمّم وأبني واجهات رقمية هادئة وواضحة، تحترم وقت من يستخدمها وتليق بالعلامة اللي تمثّلها.
+      </p>
+      <div class="hero__actions reveal-hero">
+        <a class="btn btn--primary" href="#work">شوف أعمالي</a>
+        <a class="btn btn--ghost" href="#contact">تواصل معي</a>
+      </div>
+      <p class="hero__place reveal-hero">[المدينة]، ومتاح لمشاريع جديدة</p>
+    </section>
+
+    <!-- نبذة -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <h2 class="h2 split" id="about-title">نبذة عني</h2>
+      <div class="about__grid">
+        <p class="lead">
+          [نص مؤقت] أنا أحمد، مصمم ومطوّر واجهات بخبرة [عدد] سنوات. أشتغل على المسافة بين الشكل والوظيفة،
+          فما أكتفي بأن يكون الموقع جميل، لازم يكون سريع وسهل ومفهوم من أول نظرة.
+        </p>
+        <dl class="facts">
+          <div><dt>التخصص</dt><dd>[تخصصك]</dd></div>
+          <div><dt>الخبرة</dt><dd>[عدد] سنوات</dd></div>
+          <div><dt>اللغات</dt><dd>العربية، الإنجليزية</dd></div>
+          <div><dt>الموقع</dt><dd>[المدينة]</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- المهارات -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <h2 class="h2 split" id="skills-title">مهاراتي</h2>
+      <div class="skills__groups">
+        <div class="skill-group">
+          <h3 class="h3">التصميم</h3>
+          <p>تصميم الواجهات، أنظمة التصميم، تجربة المستخدم، الهوية البصرية، Figma</p>
+        </div>
+        <div class="skill-group">
+          <h3 class="h3">التطوير</h3>
+          <p>تحسين الأداء، وبناء الواجهات بـ <span dir="ltr">HTML, CSS, JavaScript, React, Three.js, GSAP</span></p>
+        </div>
+        <div class="skill-group">
+          <h3 class="h3">العمل</h3>
+          <p>إدارة المشاريع، الكتابة للواجهات، العمل مع الفرق عن بُعد، تقديم الأفكار للعملاء</p>
+        </div>
+      </div>
+      <p class="note">[نص مؤقت: عدّل المهارات حسب مجالك]</p>
+    </section>
+
+    <!-- الأعمال -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <h2 class="h2 split" id="work-title">أعمالي</h2>
+      <ul class="work__list">
+        <li class="work__item" data-art="0">
+          <a href="#" aria-label="مشروع أول، هوية ومتجر إلكتروني، ٢٠٢٦">
+            <span class="work__title">[مشروع أول]</span>
+            <span class="work__kind">هوية ومتجر إلكتروني</span>
+            <span class="work__year">٢٠٢٦</span>
+            <span class="work__thumb" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li class="work__item" data-art="1">
+          <a href="#" aria-label="مشروع ثاني، تطبيق حجوزات، ٢٠٢٥">
+            <span class="work__title">[مشروع ثاني]</span>
+            <span class="work__kind">تطبيق حجوزات</span>
+            <span class="work__year">٢٠٢٥</span>
+            <span class="work__thumb" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li class="work__item" data-art="2">
+          <a href="#" aria-label="مشروع ثالث، موقع تفاعلي ثلاثي الأبعاد، ٢٠٢٥">
+            <span class="work__title">[مشروع ثالث]</span>
+            <span class="work__kind">موقع تفاعلي ثلاثي الأبعاد</span>
+            <span class="work__year">٢٠٢٥</span>
+            <span class="work__thumb" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li class="work__item" data-art="3">
+          <a href="#" aria-label="مشروع رابع، لوحة تحكم، ٢٠٢٤">
+            <span class="work__title">[مشروع رابع]</span>
+            <span class="work__kind">لوحة تحكم</span>
+            <span class="work__year">٢٠٢٤</span>
+            <span class="work__thumb" aria-hidden="true"></span>
+          </a>
+        </li>
+      </ul>
+      <div class="work__preview" aria-hidden="true"></div>
+    </section>
+
+    <!-- التواصل -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <h2 class="h2 split" id="contact-title">عندك مشروع؟ خلنا نتكلم</h2>
+      <a class="contact__mail" href="mailto:ahmad19255015@gmail.com" dir="ltr">ahmad19255015@gmail.com</a>
+      <div class="contact__row">
+        <button class="btn btn--primary" id="copy-mail" type="button">انسخ الإيميل</button>
+        <span class="contact__status" role="status" aria-live="polite"></span>
+      </div>
+      <ul class="socials" aria-label="روابط التواصل">
+        <li><a href="#" rel="noopener">لينكدإن</a></li>
+        <li><a href="#" rel="noopener">إكس</a></li>
+        <li><a href="#" rel="noopener">بيهانس</a></li>
+        <li><a href="#" rel="noopener">جت هب</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© ٢٠٢٦ أحمد</span>
+    <a href="#top">للأعلى</a>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

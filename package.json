@@ -1,0 +1,32 @@
+{
+  "name": "ahmadweb",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fonts": "node scripts/fonts.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agentstack201/Ahmadweb.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/agentstack201/Ahmadweb/issues"
+  },
+  "homepage": "https://github.com/agentstack201/Ahmadweb#readme",
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.0",
+    "gsap": "^3.15.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  },
+  "private": true,
+  "type": "module"
+}
